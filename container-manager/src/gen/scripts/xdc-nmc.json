@@ -43,7 +43,8 @@
     ]
   },
   "Blocks": {
-    "TargetBlockGasLimit": 50000000
+    "TargetBlockGasLimit": 50000000,
+    "MinGasPrice": 0
   },
   "Merge": {
     "Enabled": false
